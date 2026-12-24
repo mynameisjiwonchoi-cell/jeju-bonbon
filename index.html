@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="제주의 햇살을 담은 달콤한 한라봉, 제주 봉봉 한라봉">
+<title>제주 봉봉 한라봉 | Jeju BonBon Hallabong</title>
+<style>
+:root{--orange:#f28b28;--deep:#263b2d;--cream:#fff8ed;--ink:#273128;--muted:#69736a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:#fffaf2eF;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #eadfce}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;font-size:1.15rem;color:var(--deep);letter-spacing:-.04em}.brand span{color:var(--orange)}nav{display:flex;gap:26px;font-size:.92rem;font-weight:650}
+.hero{padding:76px 0 86px;background:radial-gradient(circle at 78% 34%,#ffd58c 0 12%,transparent 12.5%),linear-gradient(135deg,#fff4df,#ffe5bd 58%,#f8c77e);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}.eyebrow{color:#9b5b18;font-weight:800;letter-spacing:.12em;font-size:.8rem}.hero h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.08;letter-spacing:-.07em;margin:14px 0 20px;color:var(--deep)}.hero h1 em{font-style:normal;color:#e8781e}.hero p{font-size:1.08rem;color:#5c5b4c;max-width:470px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:800}.primary{background:var(--deep);color:white}.secondary{border:1px solid #b67a39;color:#71451c;background:#fff9}
+.fruit-art{min-height:330px;display:grid;place-items:center;position:relative}.fruit{font-size:clamp(150px,24vw,260px);filter:drop-shadow(0 24px 18px #a75d2940);transform:rotate(-9deg)}.leaf{position:absolute;font-size:70px;right:15%;top:9%;transform:rotate(28deg)}.spark{position:absolute;font-size:34px;left:12%;bottom:18%}
+section{padding:78px 0}.section-tag{text-align:center;color:#d47721;font-size:.8rem;font-weight:900;letter-spacing:.15em}.section-title{text-align:center;font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.05em;margin:8px 0 12px;color:var(--deep)}.section-desc{text-align:center;color:var(--muted);margin:0 auto 38px;max-width:580px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:white;border:1px solid #f0e5d5;border-radius:22px;padding:27px;text-align:center}.feature .ico{font-size:2.1rem}.feature h3{margin:10px 0 6px;color:var(--deep)}.feature p{margin:0;color:var(--muted);font-size:.94rem}
+.product{background:#fff}.product-box{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:#fff8ed;border-radius:28px;padding:34px}.product-visual{min-height:260px;border-radius:22px;background:linear-gradient(145deg,#ffe2ad,#ffc66d);display:grid;place-items:center;font-size:145px}.product h3{font-size:1.8rem;margin:0 0 10px;color:var(--deep)}.pill{display:inline-block;background:#ffebca;color:#9b5b18;padding:5px 12px;border-radius:99px;font-size:.8rem;font-weight:800}
+.story{background:var(--deep);color:#fff}.story .section-title{color:#fff}.story .section-desc{color:#d5dfd2}.story-card{max-width:760px;margin:auto;text-align:center;font-size:1.08rem;color:#e5eee3}.story-card strong{color:#ffd18a}
+.contact{text-align:center}.contact-panel{max-width:720px;margin:auto;padding:35px;border-radius:26px;background:#fff;border:1px solid #f0e5d5}.contact-panel h3{font-size:1.5rem;color:var(--deep);margin:0 0 8px}.contact-panel p{color:var(--muted);margin:0 0 20px}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{background:#1e3024;color:#dce5dc;padding:28px 0;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.notice{font-size:.78rem;color:#aebcaf;margin-top:8px}
+@media(max-width:720px){nav{gap:13px;font-size:.8rem}.hero{padding:55px 0}.hero-grid,.product-box{grid-template-columns:1fr}.fruit-art{min-height:220px}.features{grid-template-columns:1fr}.product-box{padding:20px}.product-visual{min-height:210px}section{padding:60px 0}}
+@media(max-width:430px){nav a:nth-child(2){display:none}.nav{height:64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">🍊 제주 <span>봉봉</span> 한라봉</a><nav><a href="#about">브랜드 소개</a><a href="#product">한라봉</a><a href="#contact">문의하기</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">FROM JEJU, WITH SUNSHINE</div><h1>제주의 햇살을<br><em>한입 가득</em></h1><p>상큼한 향과 달콤한 풍미를 담은 제주 봉봉 한라봉. 제주의 따뜻한 기분을 전해드려요.</p><div class="actions"><a class="btn primary" href="#product">한라봉 만나보기</a><a class="btn secondary" href="#contact">문의하기</a></div></div><div class="fruit-art" aria-label="한라봉 일러스트"><div class="fruit">🍊</div><div class="leaf">🌿</div><div class="spark">✦</div></div></div></section>
+<section id="about"><div class="wrap"><div class="section-tag">OUR PROMISE</div><h2 class="section-title">봉봉이 전하는 제주 한 조각</h2><p class="section-desc">제주를 떠올리게 하는 산뜻함과 기분 좋은 달콤함을 전하고 싶습니다.</p><div class="features"><article class="feature"><div class="ico">☀️</div><h3>제주의 햇살</h3><p>따뜻한 제주를 생각나게 하는 상큼한 한라봉 이야기.</p></article><article class="feature"><div class="ico">🍊</div><h3>기분 좋은 풍미</h3><p>한라봉 특유의 향긋함과 달콤새콤한 매력.</p></article><article class="feature"><div class="ico">💛</div><h3>마음을 담아</h3><p>소중한 사람에게 전하고 싶은 제주 감귤의 즐거움.</p></article></div></div></section>
+<section class="product" id="product"><div class="wrap"><div class="section-tag">OUR HALLABONG</div><h2 class="section-title">제주 봉봉 한라봉</h2><p class="section-desc">제주의 매력을 담은 대표 과일, 한라봉을 만나보세요.</p><div class="product-box"><div class="product-visual">🍊</div><div><span class="pill">JEJU CITRUS</span><h3>한라봉</h3><p>톡톡 터지는 과즙과 향긋한 향이 매력적인 제주 한라봉. 간식으로도, 선물로도 잘 어울립니다.</p><p style="color:#8a6a45;font-size:.9rem">※ 판매 규격, 가격, 배송 정보는 운영자가 확정 후 추가해 주세요.</p><a class="btn primary" href="#contact">구매·상품 문의</a></div></div></div></section>
+<section class="story"><div class="wrap"><div class="section-tag" style="color:#ffd18a">A LITTLE STORY FROM JEJU</div><h2 class="section-title">제주에서 온 달콤한 인사</h2><p class="section-desc">작은 한라봉 하나에도 제주의 햇살과 바람이 담겨 있다고 생각해요.</p><div class="story-card">제주 봉봉 한라봉은 <strong>제주의 싱그러움을 전하는 브랜드</strong>를 꿈꿉니다.<br>한입 베어 무는 순간, 제주가 떠오를 수 있도록 정성을 담겠습니다.</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-tag">CONTACT</div><h2 class="section-title">궁금한 점이 있으신가요?</h2><p class="section-desc">상품, 주문, 배송 관련 문의를 남겨주세요.</p><div class="contact-panel"><h3>제주 봉봉 한라봉</h3><p>공식 문의 채널을 준비 중입니다.<br>운영 중인 인스타그램 계정과 연락처를 여기에 연결해 주세요.</p><div class="contact-links"><a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">인스타그램 방문</a><a class="btn secondary" href="#home">맨 위로</a></div></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><strong>🍊 제주 봉봉 한라봉</strong><span>제주의 햇살을 한입 가득.</span></div><div class="notice">본 페이지는 브랜드 소개용 초안입니다. 실제 판매 정보, 사업자 정보, 고객센터, 배송·교환·환불 정책을 확인해 게시하세요.</div><div class="notice">© 2026 Jeju BonBon Hallabong. All rights reserved.</div></div></footer>
+</body></html>
